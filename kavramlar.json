@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "Web sitelerinin alan adlarını bilgisayarların iletişim kurabildiği sayısal IP adreslerine çeviren sistemdir.",
+    "ornek": "Adres çubuğuna bozok.edu.tr yazdığımızda tarayıcının önce sunucunun IP adresini bulması."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun tarayıcıdan gelen isteğe verdiği cevabın durumunu bildiren üç basamaklı sayısal koddur.",
+    "ornek": "Sayfa sorunsuz açıldığında 200 OK, sayfa sunucuda bulunamadığında 404 Not Found dönmesi."
+  },
+  {
+    "id": 3,
+    "terim": "HTTPS",
+    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile web sunucusu arasındaki veri akışını şifreleyerek güvenli hale getiren iletişim protokolüdür.",
+    "ornek": "Banka veya e-Devlet girişlerinde şifrelerimizin ağ üzerinde gizli iletilmesi."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git Version Control",
+    "hafta": 4,
+    "tanim": "Yazılım geliştirme sürecinde dosyalarda yapılan tüm değişiklikleri geçmişe dönük takip etmeyi sağlayan sürüm kontrol sistemidir.",
+    "ornek": "Hatalı bir kod yazdığımızda projenin bir önceki çalışan haline kolayca geri dönebilmek."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Git Commit",
+    "hafta": 4,
+    "tanim": "Kodda yapılan değişikliklerin kısa bir açıklama mesajıyla yerel depoya kaydedilmesi işlemidir.",
+    "ornek": "Ödevin ilk gününde README.md dosyasını oluşturup depoya kaydetmek."
+  },
+  {
+    "id": 6,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfa içeriğinin görevini ve anlamını hem tarayıcıya hem de geliştiriciye açıkça anlatan HTML etiketleridir.",
+    "ornek": "Sayfanın üst menüsü için div yerine nav, alt kısmı için footer etiketi kullanmak."
+  },
+  {
+    "id": 7,
+    "terim": "CSS Box Model",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "HTML öğelerinin içerik, iç boşluk, kenarlık ve dış boşluk katmanlarından oluşan bir kutu yapısında modellenmesidir.",
+    "ornek": "Bir kartın içindeki yazının kenarlara yapışmaması için padding değeri vermek."
+  },
+  {
+    "id": 8,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML sayfasını JavaScript ile erişilip güncellenebilen ağaç yapısında bir nesne modeline dönüştürmesidir.",
+    "ornek": "Butona tıklandığında JavaScript kullanarak sayfadaki bir başlık metnini değiştirmek."
+  },
+  {
+    "id": 9,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama, klavyeden tuşa basma veya fare hareketi gibi eylemlerini yakalayıp ilgili fonksiyonu çalıştıran yapıdır.",
+    "ornek": "Arama kutusuna harf yazıldığı anda kavram listesini filtreleyen kodu tetiklemek."
+  },
+  {
+    "id": 10,
+    "terim": "QuerySelector",
+    "ingilizce": "Document querySelector",
+    "hafta": 6,
+    "tanim": "CSS seçicilerini kullanarak HTML belgesi içindeki ilk eşleşen elemanı JavaScript tarafında seçmeyi sağlayan metottur.",
+    "ornek": "Sayfadaki arama giriş kutusuna id veya sınıf adı üzerinden erişmek."
+  },
+  {
+    "id": 11,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Uygulamalar arasında veri taşımak için kullanılan, anahtar-değer çiftlerine dayalı hafif ve okunabilir metin tabanlı veri formatıdır.",
+    "ornek": "Sözlük terimlerini ve açıklamalarını sakladığımız kavramlar.json dosyası."
+  },
+  {
+    "id": 12,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript ile sunuculara veya harici JSON dosyalarına asenkron istek gönderip veri almayı sağlayan tarayıcı arayüzüdür.",
+    "ornek": "Sayfayı yenilemeden kavramlar.json dosyasındaki verileri çekip ekrana yazdırmak."
+  },
+  {
+    "id": 13,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 7,
+    "tanim": "Veri indirme gibi zaman alan işlemlerin sayfanın donmasına yol açmadan arka planda yürütülmesini sağlayan programlama yöntemidir.",
+    "ornek": "Sunucudan yanıt beklenirken kullanıcının sayfayı gezinmeye devam edebilmesi."
+  },
+  {
+    "id": 14,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Web arayüzünün tekrar kullanılabilir, kendi tasarım ve mantığına sahip bağımsız küçük parçalara ayrılmasıdır.",
+    "ornek": "Sözlük sayfasındaki her bir terim kutusunu ayrı bir kart bileşeni olarak tasarlamak."
+  },
+  {
+    "id": 15,
+    "terim": "SPA",
+    "ingilizce": "Single Page Application",
+    "hafta": 9,
+    "tanim": "Sayfalar arasında gezinirken tüm HTML belgesini baştan yüklemek yerine sadece değişen bölümü güncelleyen web uygulaması mimarisidir.",
+    "ornek": "Menüden başka bir kategoriye geçildiğinde tarayıcı sekmesi yenilenmeden içeriğin değişmesi."
+  }
+]
