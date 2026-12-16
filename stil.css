@@ -5,37 +5,38 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background-color: #f4f6f9;
-  color: #1e293b;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f6f8f5;
+  color: #1f2933;
   line-height: 1.6;
-  max-width: 1140px;
+  max-width: 1120px;
   margin: 0 auto;
   padding: 1.25rem;
 }
 
-/* Üst Bilgi (Header) */
+/* Üst Bilgi (Mavi ve Sarı Vurgulu) */
 .ust-bilgi {
-  background-color: #0f172a;
+  background-color: #164e63;
   color: #ffffff;
   padding: 1.75rem;
-  border-radius: 10px;
+  border-radius: 8px;
+  border-bottom: 5px solid #eab308;
   margin-bottom: 1.5rem;
 }
 
 .ust-bilgi h1 {
-  font-size: 1.6rem;
+  font-size: 1.55rem;
   margin-bottom: 0.4rem;
 }
 
 .ust-bilgi p {
-  color: #cbd5e1;
+  color: #e0f2fe;
   font-size: 0.95rem;
 }
 
 .ust-bilgi .hazirlayan {
   margin-top: 0.75rem;
-  color: #38bdf8;
+  color: #fde047;
   font-size: 0.95rem;
 }
 
@@ -48,8 +49,8 @@ body {
   gap: 1rem;
   background-color: #ffffff;
   padding: 1rem 1.25rem;
-  border-radius: 10px;
-  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  border: 2px solid #d9e2ec;
   margin-bottom: 1.5rem;
 }
 
@@ -58,18 +59,18 @@ body {
   flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
-  flex: 1 1 260px;
+  flex: 1 1 250px;
 }
 
 .arama-grubu label {
   font-weight: 600;
   font-size: 0.95rem;
-  color: #0f172a;
+  color: #164e63;
 }
 
 .arama-grubu input {
   padding: 0.5rem 0.75rem;
-  border: 1px solid #94a3b8;
+  border: 1.5px solid #9fb3c8;
   border-radius: 6px;
   font-size: 0.95rem;
   width: 100%;
@@ -77,8 +78,8 @@ body {
 }
 
 .arama-grubu input:focus {
-  outline: 2px solid #0284c7;
-  border-color: #0284c7;
+  outline: 2px solid #15803d;
+  border-color: #15803d;
 }
 
 .hafta-dugmeleri {
@@ -88,22 +89,26 @@ body {
 }
 
 .hafta-dugmeleri button {
-  padding: 0.45rem 0.8rem;
-  border: 1px solid #cbd5e1;
+  padding: 0.45rem 0.85rem;
+  border: 1.5px solid #cbd5e1;
   background-color: #f8fafc;
   color: #1e293b;
   border-radius: 6px;
   font-size: 0.85rem;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
 }
 
-.hafta-dugmeleri button:hover,
+.hafta-dugmeleri button:hover {
+  background-color: #fef9c3;
+  border-color: #ca8a04;
+  color: #713f12;
+}
+
 .hafta-dugmeleri button.aktif {
-  background-color: #0369a1;
+  background-color: #15803d;
   color: #ffffff;
-  border-color: #0369a1;
+  border-color: #15803d;
 }
 
 /* Kart Listesi (CSS Grid) */
@@ -116,9 +121,9 @@ body {
 .kart {
   background-color: #ffffff;
   padding: 1.35rem;
-  border-radius: 10px;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+  border-radius: 8px;
+  border: 1.5px solid #d9e2ec;
+  border-top: 4px solid #0284c7;
   display: flex;
   flex-direction: column;
   gap: 0.65rem;
@@ -126,43 +131,47 @@ body {
 
 .kart h2 {
   font-size: 1.2rem;
-  color: #0f172a;
+  color: #102a43;
 }
 
 .kart .ingilizce {
   display: block;
   font-size: 0.85rem;
   font-weight: 400;
-  color: #475569;
+  color: #486581;
   margin-top: 0.15rem;
 }
 
 .kart .etiket {
   align-self: flex-start;
-  background-color: #e0f2fe;
-  color: #0369a1;
+  background-color: #dcfce7;
+  color: #14532d;
+  border: 1px solid #86efac;
   font-size: 0.8rem;
   font-weight: 700;
   padding: 0.2rem 0.65rem;
-  border-radius: 999px;
+  border-radius: 4px;
 }
 
 .kart p {
   font-size: 0.95rem;
-  color: #334155;
+  color: #334e68;
 }
 
 .kart .ornek {
   margin-top: auto;
-  padding-top: 0.65rem;
-  border-top: 1px dashed #cbd5e1;
+  padding: 0.65rem 0.75rem;
+  background-color: #fefce8;
+  border-left: 3px solid #eab308;
+  border-radius: 4px;
   font-size: 0.88rem;
-  color: #475569;
+  color: #422006;
 }
 
 .kart code {
-  background-color: #f1f5f9;
-  padding: 0.1rem 0.3rem;
+  background-color: #e0f2fe;
+  color: #0c4a6e;
+  padding: 0.1rem 0.35rem;
   border-radius: 4px;
   font-size: 0.85rem;
 }
@@ -172,8 +181,8 @@ body {
   margin-top: 2rem;
   padding: 1.25rem;
   text-align: center;
-  background-color: #e2e8f0;
-  color: #1e293b;
+  background-color: #164e63;
+  color: #f0f9ff;
   border-radius: 8px;
   font-size: 0.9rem;
   font-weight: 500;
