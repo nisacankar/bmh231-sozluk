@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü - Nisa Cankar</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+  <header class="ust-bilgi">
+    <h1>BMH231 Web Programlama Kavram Sözlüğü</h1>
+    <p>Web teknolojileri, mimarileri ve geliştirme süreçlerine dair temel kavramların yer aldığı dijital sözlük.</p>
+    <p class="hazirlayan"><strong>Hazırlayan:</strong> Nisa Cankar</p>
+  </header>
+
+  <section class="arac-cubugu" aria-label="Arama ve Filtreleme">
+    <div class="arama-grubu">
+      <label for="kavram-arama">Kavram Ara:</label>
+      <input type="search" id="kavram-arama" name="arama" placeholder="Örn: DNS, SSR, REST...">
+    </div>
+
+    <div class="hafta-dugmeleri" role="group" aria-label="Hafta Süzgeci">
+      <button type="button" class="aktif">Tümü</button>
+      <button type="button">Hafta 3</button>
+      <button type="button">Hafta 4</button>
+      <button type="button">Hafta 5</button>
+      <button type="button">Hafta 7</button>
+      <button type="button">Hafta 10</button>
+      <button type="button">Hafta 11</button>
+    </div>
+  </section>
+
+  <main class="kart-listesi">
+    <article class="kart">
+      <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
+      <p class="etiket">Hafta 3</p>
+      <p>İnsanların okuyabileceği alan adlarını (domain) bilgisayarların iletişim kurmak için kullandığı sayısal IP adreslerine çeviren hiyerarşik adlandırma sistemidir.</p>
+      <p class="ornek"><strong>Örnek:</strong> Tarayıcıya bozok.edu.tr yazıldığında arka planda ilgili sunucunun IP adresinin çözümlenmesi.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Git <span class="ingilizce">Distributed Version Control System</span></h2>
+      <p class="etiket">Hafta 4</p>
+      <p>Yazılım geliştirme sürecinde kaynak kodlardaki değişiklikleri takip etmeyi, geçmiş sürümlere dönmeyi ve ekip çalışmasını kolaylaştıran dağıtık sürüm kontrol sistemidir.</p>
+      <p class="ornek"><strong>Örnek:</strong> Yerel bilgisayardaki kod değişikliklerini <code>git commit</code> komutuyla kayıt altına almak.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
+      <p class="etiket">Hafta 5</p>
+      <p>Web sayfasındaki içeriğin yalnızca görünümünü değil, anlamını ve yapısal görevini de hem tarayıcılara hem de ekran okuyuculara açıkça bildiren etiketlerin kullanılmasıdır.</p>
+      <p class="ornek"><strong>Örnek:</strong> Her yeri <code><div></code> ile sarmalamak yerine <code><header></code>, <code><main></code> ve <code><article></code> kullanmak.</p>
+    </article>
+
+    <article class="kart">
+      <h2>JSON <span class="ingilizce">JavaScript Object Notation</span></h2>
+      <p class="etiket">Hafta 7</p>
+      <p>İnsanlar tarafından kolayca okunabilen, makineler tarafından ise hızlıca ayrıştırılabilen (parse), anahtar-değer çiftlerine dayalı hafif bir veri değişim formatıdır.</p>
+      <p class="ornek"><strong>Örnek:</strong> Sözlük verilerinin <code>kavramlar.json</code> dosyasında nesne dizisi olarak saklanması.</p>
+    </article>
+
+    <article class="kart">
+      <h2>SSR <span class="ingilizce">Server-Side Rendering</span></h2>
+      <p class="etiket">Hafta 10</p>
+      <p>Web sayfasının HTML içeriğinin kullanıcının tarayıcısı yerine sunucu tarafında oluşturulup istemciye hazır bir belge olarak gönderildiği işleme stratejisidir.</p>
+      <p class="ornek"><strong>Örnek:</strong> Arama motorlarının (SEO) sayfa içeriğini doğrudan kaynak kodda görebilmesi için Next.js ile sunucu taraflı sayfa üretmek.</p>
+    </article>
+
+    <article class="kart">
+      <h2>SSG <span class="ingilizce">Static Site Generation</span></h2>
+      <p class="etiket">Hafta 10</p>
+      <p>Web sayfalarının kullanıcı siteyi ziyaret ettiğinde değil, proje derlenirken (build time) önceden statik HTML dosyaları olarak üretilmesi yöntemidir.</p>
+      <p class="ornek"><strong>Örnek:</strong> Değişmeyen dokümantasyon veya blog sayfalarının önceden derlenip CDN üzerinden hızlıca sunulması.</p>
+    </article>
+
+    <article class="kart">
+      <h2>REST API <span class="ingilizce">Representational State Transfer API</span></h2>
+      <p class="etiket">Hafta 11</p>
+      <p>İstemci ile sunucu arasında HTTP protokolü (GET, POST, PUT, DELETE) üzerinden durumsuz (stateless) veri alışverişi sağlayan yazılım mimarisi tarzıdır.</p>
+      <p class="ornek"><strong>Örnek:</strong> Sunucudaki öğrenci listesini çekmek için <code>/api/ogrenciler</code> adresine HTTP GET isteği göndermek.</p>
+    </article>
+  </main>
+
+  <footer class="alt-bilgi">
+    <p>BMH231 Web Programlama | Öğrenci No: 16008125025 | 2026</p>
+  </footer>
+
+</body>
+</html>
