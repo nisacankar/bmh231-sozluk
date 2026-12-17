@@ -1,122 +1,202 @@
 [
   {
     "id": 1,
-    "terim": "DNS",
-    "ingilizce": "Domain Name System",
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
     "hafta": 3,
-    "tanim": "Web sitelerinin alan adlarını bilgisayarların iletişim kurabildiği sayısal IP adreslerine çeviren sistemdir.",
-    "ornek": "Adres çubuğuna bozok.edu.tr yazdığımızda tarayıcının önce sunucunun IP adresini bulması."
+    "tanim": "Web tarayıcıları ile sunucular arasında metin, görsel ve diğer medya dosyalarının aktarılmasını sağlayan temel uygulama katmanı protokolüdür.",
+    "ornek": "Tarayıcının bir web sayfasını açmak için sunucuya HTTP GET isteği göndermesi."
   },
   {
     "id": 2,
-    "terim": "HTTP Durum Kodu",
-    "ingilizce": "HTTP Status Code",
+    "terim": "HTTPS",
+    "ingilizce": "HyperText Transfer Protocol Secure",
     "hafta": 3,
-    "tanim": "Sunucunun tarayıcıdan gelen isteğe verdiği cevabın durumunu bildiren üç basamaklı sayısal koddur.",
-    "ornek": "Sayfa sorunsuz açıldığında 200 OK, sayfa sunucuda bulunamadığında 404 Not Found dönmesi."
+    "tanim": "HTTP protokolünün TLS/SSL şifrelemesi ile güçlendirilmiş, veri gizliliği ve bütünlüğü sağlayan güvenli sürümüdür.",
+    "ornek": "E-ticaret sitelerinde kredi kartı bilgilerinin şifrelenerek iletilmesi."
   },
   {
     "id": 3,
-    "terim": "HTTPS",
-    "ingilizce": "Hypertext Transfer Protocol Secure",
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
     "hafta": 3,
-    "tanim": "Tarayıcı ile web sunucusu arasındaki veri akışını şifreleyerek güvenli hale getiren iletişim protokolüdür.",
-    "ornek": "Banka veya e-Devlet girişlerinde şifrelerimizin ağ üzerinde gizli iletilmesi."
+    "tanim": "Alan adlarını bilgisayarların ağ üzerinde birbirini bulmasını sağlayan IP adreslerine dönüştüren sistemdir.",
+    "ornek": "bozok.edu.tr adresinin ilgili sunucu IP adresine çözümlenmesi."
   },
   {
     "id": 4,
-    "terim": "Git",
-    "ingilizce": "Git Version Control",
-    "hafta": 4,
-    "tanim": "Yazılım geliştirme sürecinde dosyalarda yapılan tüm değişiklikleri geçmişe dönük takip etmeyi sağlayan sürüm kontrol sistemidir.",
-    "ornek": "Hatalı bir kod yazdığımızda projenin bir önceki çalışan haline kolayca geri dönebilmek."
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "İnternet üzerindeki bir kaynağın tam konumunu ve ona erişmek için kullanılacak protokolü belirten standart adrestir.",
+    "ornek": "https://github.com/nisacankar/bmh231-sozluk adresi."
   },
   {
     "id": 5,
-    "terim": "Commit",
-    "ingilizce": "Git Commit",
-    "hafta": 4,
-    "tanim": "Kodda yapılan değişikliklerin kısa bir açıklama mesajıyla yerel depoya kaydedilmesi işlemidir.",
-    "ornek": "Ödevin ilk gününde README.md dosyasını oluşturup depoya kaydetmek."
+    "terim": "İstemci-Sunucu Mimarisi",
+    "ingilizce": "Client-Server Architecture",
+    "hafta": 3,
+    "tanim": "Hizmet talep eden istemci (tarayıcı) ile bu talepleri işleyip yanıt döndüren sunucu arasındaki görev paylaşım modelidir.",
+    "ornek": "Tarayıcının (istemci) web sunucusundan index.html dosyasını istemesi."
   },
   {
     "id": 6,
-    "terim": "Semantik HTML",
-    "ingilizce": "Semantic HTML",
-    "hafta": 5,
-    "tanim": "Sayfa içeriğinin görevini ve anlamını hem tarayıcıya hem de geliştiriciye açıkça anlatan HTML etiketleridir.",
-    "ornek": "Sayfanın üst menüsü için div yerine nav, alt kısmı için footer etiketi kullanmak."
+    "terim": "Git",
+    "ingilizce": "Distributed Version Control System",
+    "hafta": 4,
+    "tanim": "Kaynak kodlardaki değişiklikleri kaydeden, geri almayı ve dallanmayı (branch) sağlayan dağıtık sürüm kontrol sistemidir.",
+    "ornek": "git commit komutu ile yapılan değişikliklerin yerel depoya işlenmesi."
   },
   {
     "id": 7,
-    "terim": "CSS Box Model",
-    "ingilizce": "CSS Box Model",
-    "hafta": 5,
-    "tanim": "HTML öğelerinin içerik, iç boşluk, kenarlık ve dış boşluk katmanlarından oluşan bir kutu yapısında modellenmesidir.",
-    "ornek": "Bir kartın içindeki yazının kenarlara yapışmaması için padding değeri vermek."
+    "terim": "Repository",
+    "ingilizce": "Code Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin tüm dosyalarını ve bu dosyaların geçmiş sürüm kayıtlarını barındıran proje deposudur.",
+    "ornek": "GitHub üzerinde açılan bmh231-sozluk deposu."
   },
   {
     "id": 8,
-    "terim": "DOM",
-    "ingilizce": "Document Object Model",
-    "hafta": 6,
-    "tanim": "Tarayıcının HTML sayfasını JavaScript ile erişilip güncellenebilen ağaç yapısında bir nesne modeline dönüştürmesidir.",
-    "ornek": "Butona tıklandığında JavaScript kullanarak sayfadaki bir başlık metnini değiştirmek."
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Proje dosyalarında yapılan değişikliklerin açıklayıcı bir mesajla sürüm geçmişine kaydedilmesi işlemidir.",
+    "ornek": "git commit -m 'Grid düzeni eklendi' komutu."
   },
   {
     "id": 9,
-    "terim": "Olay Dinleyici",
-    "ingilizce": "Event Listener",
-    "hafta": 6,
-    "tanim": "Kullanıcının tıklama, klavyeden tuşa basma veya fare hareketi gibi eylemlerini yakalayıp ilgili fonksiyonu çalıştıran yapıdır.",
-    "ornek": "Arama kutusuna harf yazıldığı anda kavram listesini filtreleyen kodu tetiklemek."
+    "terim": "Branch",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Ana kod tabanını etkilemeden yeni özellik geliştirmek veya hata düzeltmek için oluşturulan bağımsız çalışma dalıdır.",
+    "ornek": "GitHub Pages yayınını main dalı üzerinden yapılandırmak."
   },
   {
     "id": 10,
-    "terim": "QuerySelector",
-    "ingilizce": "Document querySelector",
-    "hafta": 6,
-    "tanim": "CSS seçicilerini kullanarak HTML belgesi içindeki ilk eşleşen elemanı JavaScript tarafında seçmeyi sağlayan metottur.",
-    "ornek": "Sayfadaki arama giriş kutusuna id veya sınıf adı üzerinden erişmek."
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "İçeriğin anlamını ve sayfa içindeki rolünü tarayıcılara ve yardımcı teknolojilere bildiren HTML etiketlerinin kullanımıdır.",
+    "ornek": "Sayfa alt bilgisi için div yerine footer etiketini kullanmak."
   },
   {
     "id": 11,
-    "terim": "JSON",
-    "ingilizce": "JavaScript Object Notation",
-    "hafta": 7,
-    "tanim": "Uygulamalar arasında veri taşımak için kullanılan, anahtar-değer çiftlerine dayalı hafif ve okunabilir metin tabanlı veri formatıdır.",
-    "ornek": "Sözlük terimlerini ve açıklamalarını sakladığımız kavramlar.json dosyası."
+    "terim": "Box Model",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "HTML öğelerinin içerik (content), iç boşluk (padding), kenarlık (border) ve dış boşluk (margin) katmanlarından oluşan yerleşim yapısıdır.",
+    "ornek": "Kartların içindeki metinle kenarlık arasına padding ile boşluk vermek."
   },
   {
     "id": 12,
-    "terim": "Fetch API",
-    "ingilizce": "Fetch API",
-    "hafta": 7,
-    "tanim": "JavaScript ile sunuculara veya harici JSON dosyalarına asenkron istek gönderip veri almayı sağlayan tarayıcı arayüzüdür.",
-    "ornek": "Sayfayı yenilemeden kavramlar.json dosyasındaki verileri çekip ekrana yazdırmak."
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek boyutlu (yatay veya dikey) eksende hizalamak ve boşlukları dinamik dağıtmak için kullanılan CSS düzen modelidir.",
+    "ornek": "Araç çubuğundaki arama kutusu ve düğmeleri yan yana hizalamak."
   },
   {
     "id": 13,
-    "terim": "Asenkron Programlama",
-    "ingilizce": "Asynchronous Programming",
-    "hafta": 7,
-    "tanim": "Veri indirme gibi zaman alan işlemlerin sayfanın donmasına yol açmadan arka planda yürütülmesini sağlayan programlama yöntemidir.",
-    "ornek": "Sunucudan yanıt beklenirken kullanıcının sayfayı gezinmeye devam edebilmesi."
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Sayfa düzenini satır ve sütunlardan oluşan iki boyutlu bir ızgara sistemiyle tasarlamayı sağlayan CSS modülüdür.",
+    "ornek": "Kavram kartlarını geniş ekranda yan yana, dar ekranda tek sütun dizmek."
   },
   {
     "id": 14,
-    "terim": "Bileşen",
-    "ingilizce": "Component",
-    "hafta": 9,
-    "tanim": "Web arayüzünün tekrar kullanılabilir, kendi tasarım ve mantığına sahip bağımsız küçük parçalara ayrılmasıdır.",
-    "ornek": "Sözlük sayfasındaki her bir terim kutusunu ayrı bir kart bileşeni olarak tasarlamak."
+    "terim": "Responsive Tasarım",
+    "ingilizce": "Responsive Web Design",
+    "hafta": 5,
+    "tanim": "Web sayfasının masaüstü, tablet ve mobil gibi farklı ekran boyutlarına otomatik uyum sağlaması yaklaşımıdır.",
+    "ornek": "375 piksel telefon ekranında yatay kaydırma çıkmadan kartların tek sütuna düşmesi."
   },
   {
     "id": 15,
-    "terim": "SPA",
-    "ingilizce": "Single Page Application",
-    "hafta": 9,
-    "tanim": "Sayfalar arasında gezinirken tüm HTML belgesini baştan yüklemek yerine sadece değişen bölümü güncelleyen web uygulaması mimarisidir.",
-    "ornek": "Menüden başka bir kategoriye geçildiğinde tarayıcı sekmesi yenilenmeden içeriğin değişmesi."
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "HTML belgesini düğümlerden oluşan bir ağaç yapısında temsil eden ve programlama dilleriyle sayfaya müdahale etmeyi sağlayan arayüzdür.",
+    "ornek": "JavaScript kullanarak sayfaya dinamik olarak yeni kart öğeleri eklemek."
+  },
+  {
+    "id": 16,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Anahtar-değer çiftleri ve dizilerden oluşan, platform bağımsız hafif veri değişim formatıdır.",
+    "ornek": "Sözlükteki 25 kavramın yapılandırılmış biçimde kavramlar.json dosyasında tutulması."
+  },
+  {
+    "id": 17,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcı üzerinden ağ istekleri (HTTP) yaparak sunucudan asenkron olarak veri çekmeyi sağlayan modern JavaScript arayüzüdür.",
+    "ornek": "fetch('kavramlar.json') komutuyla sözlük verilerini asenkron okumak."
+  },
+  {
+    "id": 18,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 7,
+    "tanim": "Uzun süren işlemlerin (örneğin ağ istekleri) ana iş parçacığını kilitlemeden arka planda yürütülmesi yaklaşımıdır.",
+    "ornek": "JSON dosyası yüklenirken sayfa arayüzünün donmadan çalışmaya devam etmesi."
+  },
+  {
+    "id": 19,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa içeriğinin sunucudan boş bir HTML iskeleti olarak gelip tarayıcıda JavaScript çalıştırılarak oluşturulması yöntemidir.",
+    "ornek": "Klasik React uygulamalarında içeriğin tarayıcı tarafında DOM'a basılması."
+  },
+  {
+    "id": 20,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Her istekte sayfa HTML'inin sunucu üzerinde üretilip istemciye doğrudan görüntülenebilir şekilde gönderildiği render stratejisidir.",
+    "ornek": "Haber sitelerinde arama motoru indekslemesi için sayfanın sunucuda oluşturulması."
+  },
+  {
+    "id": 21,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların proje derleme (build) aşamasında bir kez statik HTML olarak üretilip doğrudan sunulduğu render yöntemidir.",
+    "ornek": "GitHub Pages üzerinde barındırılan statik HTML dosyalarının doğrudan sunulması."
+  },
+  {
+    "id": 22,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "Mevcut bir arayüz kütüphanesinin üzerine yönlendirme (routing), SSR ve SSG gibi tam yığın yetenekler ekleyen üst çatılardır.",
+    "ornek": "React tabanlı Next.js veya Vue tabanlı Nuxt.js kullanmak."
+  },
+  {
+    "id": 23,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "Web servisleri arasında standart HTTP metotlarını kullanarak durumsuz iletişim kuran mimari yaklaşımdır.",
+    "ornek": "Sunucudan JSON formatında kullanıcı verisi çekmek için GET isteği atmak."
+  },
+  {
+    "id": 24,
+    "terim": "Middleware",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Backend uygulamalarında gelen HTTP isteği ile nihai yanıt arasına girerek kimlik doğrulama veya günlükleme yapan ara katman yazılımıdır.",
+    "ornek": "Kullanıcının oturum açıp açmadığını kontrol eden Express.js ara yazılımı."
+  },
+  {
+    "id": 25,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "İlişkisel veri tabanı tablolarını nesne yönelimli programlama dillerindeki sınıflarla eşleştirerek SQL yazmadan veri yönetimi sağlayan tekniktir.",
+    "ornek": "Node.js tarafında Prisma veya Sequelize kullanarak veri tabanı sorgusu yapmak."
   }
 ]
