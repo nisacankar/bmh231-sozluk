@@ -198,5 +198,61 @@
     "hafta": 11,
     "tanim": "İlişkisel veri tabanı tablolarını nesne yönelimli programlama dillerindeki sınıflarla eşleştirerek SQL yazmadan veri yönetimi sağlayan tekniktir.",
     "ornek": "Node.js tarafında Prisma veya Sequelize kullanarak veri tabanı sorgusu yapmak."
+  },
+  {
+    "id": 26,
+    "terim": "CORS",
+    "ingilizce": "Cross-Origin Resource Sharing",
+    "hafta": 11,
+    "tanım": "Tarayıcının bir web sayfasının farklı bir alan adından veri çekmesini güvenlik amacıyla denetleyen mekanizmadır.",
+    "ornek": "Backend sunucusunda istemci adresine izin veren Access-Control-Allow-Origin başlığı eklemek."
+  },
+  {
+    "id": 27,
+    "terim": "Kimlik Doğrulama",
+    "ingilizce": "Authentication",
+    "hafta": 12,
+    "tanım": "Sisteme giriş yapmaya çalışan kullanıcının gerçekten iddia ettiği kişi olup olmadığını doğrulama sürecidir.",
+    "ornek": "Kullanıcı adı ve şifre ile oturum açmak."
+  },
+  {
+    "id": 28,
+    "terim": "Yetkilendirme",
+    "ingilizce": "Authorization",
+    "hafta": 12,
+    "tanım": "Kimliği doğrulanan bir kullanıcının sistemde hangi sayfalara veya işlemlere erişebileceğini belirleme sürecidir.",
+    "ornek": "Sadece yönetici rolüne sahip kullanıcının silme butonunu kullanabilmesi."
+  },
+  {
+    "id": 29,
+    "terim": "JWT",
+    "ingilizce": "JSON Web Token",
+    "hafta": 12,
+    "tanım": "Kullanıcı oturum bilgisini sunucu ve istemci arasında imzalı olarak taşımayı sağlayan kompakt belirteç formatıdır.",
+    "ornek": "API isteklerinde Authorization başlığıyla Bearer token göndermek."
+  },
+  {
+    "id": 30,
+    "terim": "XSS",
+    "ingilizce": "Cross-Site Scripting",
+    "hafta": 12,
+    "tanım": "Saldırganın web sayfasına zararlı JavaScript kodu enjekte ederek diğer kullanıcıların verilerine ulaşmaya çalışmasıdır.",
+    "ornek": "innerHTML yerine textContent kullanarak bu açığı önlemek."
+  },
+  {
+    "id": 31,
+    "terim": "CSRF",
+    "ingilizce": "Cross-Site Request Forgery",
+    "hafta": 12,
+    "tanım": "Oturumu açık olan kullanıcının bilgisi dışında başka bir site üzerinden hedef siteye istek gönderilmesini sağlayan saldırı türüdür.",
+    "ornek": "Formlarda gizli CSRF token doğrulaması kullanmak."
+  },
+  {
+    "id": 32,
+    "terim": "Web Performansı",
+    "ingilizce": "Web Performance",
+    "hafta": 12,
+    "tanım": "Bir web sayfasının hızlı yüklenmesini ve kullanıcı etkileşimlerine gecikmeden yanıt vermesini hedefleyen iyileştirme alanıdır.",
+    "ornek": "JavaScript dosyasını defer ile yükleyerek sayfa çizimini geciktirmemek."
   }
 ]
